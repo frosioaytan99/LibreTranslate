@@ -8,7 +8,7 @@ name = "libretranslate"
 version = "1.11.0"
 description = "Free and Open Source Machine Translation API. Self-hosted, no limits, no ties to proprietary services."
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "AGPL-3.0-or-later"
 authors = [
     { name = "Piero Toffanin", email = "pt@uav4geo.com" },
     { name = "LibreTranslate Authors" },
