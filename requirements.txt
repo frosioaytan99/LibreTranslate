@@ -1,0 +1,2 @@
+# Install LibreTranslate and all runtime dependencies declared in pyproject.toml.
+.
