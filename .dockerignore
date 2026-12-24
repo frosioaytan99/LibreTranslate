@@ -7,7 +7,5 @@ venv/
 chart/
 .editorconfig
 *.yaml
-*.md
-!README.md
 !VERSION
 !LICENSE
