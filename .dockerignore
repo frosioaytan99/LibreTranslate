@@ -10,3 +10,4 @@ chart/
 *.md
 !README.md
 !VERSION
+!LICENSE
