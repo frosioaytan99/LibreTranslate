@@ -5,6 +5,7 @@ build-backend = "hatchling.build"
 [project]
 requires-python = ">=3.8"
 name = "libretranslate"
+version = "1.11.0"
 description = "Free and Open Source Machine Translation API. Self-hosted, no limits, no ties to proprietary services."
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -33,7 +34,6 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
 ]
-dynamic = ["version"]
 
 dependencies = [
     "argos-translate-lt ==1.12.1",
@@ -117,12 +117,6 @@ cov = [
 
 [[tool.hatch.envs.all.matrix]]
 python = ["3.8", "3.9", "3.10", "3.11", "3.12", "3.13"]
-
-
-# TOOLS
-[tool.hatch.version]
-path = "VERSION"
-pattern = "^(?P<version>[0-9]*.[0-9]*.[0-9]*)$"
 
 
 [tool.pytest.ini_options]
