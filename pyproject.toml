@@ -82,6 +82,9 @@ Tracker = "https://github.com/LibreTranslate/LibreTranslate/issues"
 History = "https://github.com/LibreTranslate/LibreTranslate/releases"
 
 [tool.hatch.build]
+
+[tool.hatch.build.targets.wheel]
+packages = ["libretranslate"]
 artifacts = ["*.mo"]
 
 [tool.hatch.metadata]
