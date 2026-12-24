@@ -9,9 +9,13 @@ def _get_value_str(name, default_value):
 
 
 def _get_value_int(name, default_value):
+    # Honour the platform-provided PORT when LT_PORT is not explicitly set.
+    env_value = os.environ.get(name)
+    if env_value is None and name == _prefix + 'PORT':
+        env_value = os.environ.get('PORT')
     try:
-        return int(os.environ[name])
-    except:
+        return int(env_value) if env_value is not None else default_value
+    except (TypeError, ValueError):
         return default_value
 
 
@@ -38,7 +42,7 @@ def _get_value(name, default_value, value_type):
 _default_options_objects = [
     {
         'name': 'HOST',
-        'default_value': '127.0.0.1',
+        'default_value': '0.0.0.0',
         'value_type': 'str'
     },
     {
